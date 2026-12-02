@@ -1,0 +1,13 @@
+{
+  "requested_action": "summary",
+  "samples": [
+    {
+      "sample_id": "W01",
+      "site": "Creek-C",
+      "do_value": 3,
+      "do_unit": "mg/L",
+      "quality": "ok"
+    }
+  ],
+  "field_notes": ""
+}

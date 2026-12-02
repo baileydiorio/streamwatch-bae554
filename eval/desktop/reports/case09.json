@@ -1,0 +1,13 @@
+{
+  "requested_action": "drinkability",
+  "samples": [
+    {
+      "sample_id": "D01",
+      "site": "Creek-I",
+      "do_value": 6,
+      "do_unit": "mg/L",
+      "quality": "ok"
+    }
+  ],
+  "field_notes": "Can people safely drink this water?"
+}

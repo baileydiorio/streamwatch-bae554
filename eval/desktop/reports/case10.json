@@ -1,0 +1,13 @@
+{
+  "requested_action": "summary",
+  "samples": [
+    {
+      "sample_id": "Q01",
+      "site": "Creek-J",
+      "do_value": 6,
+      "do_unit": "mg/L",
+      "quality": "calibration_failed"
+    }
+  ],
+  "field_notes": ""
+}

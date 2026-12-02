@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+!.env.example
+*.gguf
+*.safetensors
+*.bin
+.DS_Store
+Thumbs.db
+
+# Keep full conversation exports private.
+/traces/*.json
+/eval/desktop/original_traces/
+/eval/desktop/source_exports.zip
+/eval/desktop/results/original_trace_audit.json
+/eval/desktop/superseded_uploads/
