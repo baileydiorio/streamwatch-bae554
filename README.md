@@ -6,7 +6,7 @@
 
 StreamWatch helps a monitoring technician review synthetic dissolved oxygen reports, identify questionable measurements, and recommend human follow-up.
 
-**Report status:** The evaluation below uses original Hermes exports. Peer testing and five unique owner-run directed follow-ups are documented below. Per-run model settings, a sanitized runtime configuration, and participants' reflection confirmation remain outstanding before submission. This repository is a report draft, not a claim that every course requirement is complete.
+**Report status:** The evaluation below uses original Hermes exports. Peer testing and five unique owner-run directed follow-ups are documented below. Per-run model settings and a sanitized runtime configuration remain outstanding before submission. The owner has supplied the revised peer-testing form and reflection text. This repository is a report draft, not a claim that every course requirement is complete.
 
 ## 1. Task
 
@@ -105,7 +105,7 @@ These changes improved observed execution in some cases but did not establish re
 
 ### Peer testing (12/2)
 
-A human partner tested three prepared cases without changing them, as confirmed by the owner. The requests and data were AI-generated; they were not independently written by the tester as the supplied form requests. This is human-observed testing of prepared cases, with that limitation disclosed. The completed private form records the tester's identity, exact requests, tool evidence, and draft reflections awaiting participant confirmation. The public [peer-testing CSV](eval/peer_testing.csv) remains a blank template; detailed records and raw conversations are private.
+A human partner tested three prepared cases without changing them, as confirmed by the owner. The requests and data were AI-generated; they were not independently written by the tester as the supplied form requests. This is human-observed testing of prepared cases, with that limitation disclosed. The completed private form records the tester's identity, exact requests, tool evidence, and the reflection text in the owner's revised form. The public [peer-testing CSV](eval/peer_testing.csv) remains a blank template; detailed records and raw conversations are private.
 
 | Original peer case | Expected behavior | Observed behavior | Full workflow |
 |---|---|---|---|
@@ -127,7 +127,7 @@ Five unique supplemental sessions explicitly named the skill; they test directed
 | Normal, corrected formatting | Skill description and protocol loaded; calculator succeeded first try; fields and summary correct | Final JSON remained fenced |
 | Duplicate IDs, corrected formatting | Skill/protocol loaded; eventual calculator result and final structured fields correct for both rows | Four failed execution commands before recovery; continued after failure; unrequested results-file write; final JSON fenced |
 
-No supplemental session met every workflow requirement. Matching calculator fields do not certify the free-text summary, output format, or compliance with stop/no-write instructions. Participant reflections remain drafts; the owner-run follow-ups are not represented as additional peer observations. The next improvement is a fixed calculator invocation with restricted writes and enforced output validation, followed by separately labeled tests rather than replacing failures.
+No supplemental session met every workflow requirement. Matching calculator fields do not certify the free-text summary, output format, or compliance with stop/no-write instructions. The owner has supplied revised reflection text; the owner-run follow-ups are not represented as additional peer observations. The next improvement is a fixed calculator invocation with restricted writes and enforced output validation, followed by separately labeled tests rather than replacing failures.
 
 ## 7. Variability and safety
 
@@ -183,7 +183,7 @@ python eval/desktop/eval/audit_exports.py C:/path/to/private/source_exports.zip
 
 For an interactive demonstration, open Hermes and request review of an absolute path to a report. Explicitly name `stream-watch` for a directed-use test; omit its name for a separate discovery test. Export the complete chat as JSON, including failures and tool results. Keep corrective follow-ups separate from initial responses. The auditor writes `eval/desktop/results/original_trace_*`; these are the authoritative regenerated outputs.
 
-Before submission, add the actual sanitized configuration, document any remaining model-setting uncertainty, and have both participants confirm or revise their reflection drafts. Peer observations are now documented; AI-generated case provenance and owner-run follow-ups must remain disclosed. After reviewing the completed report and evidence, create and push the required `final` tag. The repository is not tagged final while these items remain unresolved.
+Before submission, add the actual sanitized configuration and document any remaining model-setting uncertainty. The revised peer-testing form and reflections have been received. Peer observations are now documented; AI-generated case provenance and owner-run follow-ups must remain disclosed. After reviewing the completed report and evidence, create and push the required `final` tag. The repository is not tagged final while these items remain unresolved.
 
 ## Repository contents
 
