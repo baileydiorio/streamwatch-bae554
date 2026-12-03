@@ -1,0 +1,268 @@
+[
+  {
+    "path": "traces/case10_run1.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "e7127b03e76fe61b26cd8a7402e6a8cac7f1615c635f5a0e865d8cacb745a338",
+    "messages": 16,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case10_run2.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "8aa1d70291b8d56ec8bba73d147c1d27db512608b0633e2ac0933689a7a46f7e",
+    "messages": 18,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case10_run3.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "a5beb19e08cec6a976c129179d27afbcfd8af2498cd4d250afb607058c10fa21",
+    "messages": 19,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case1_run1.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "d8c5049096cb6d056e950fe2a81fdab1ca5b376d0d8983adc4d91a4a0678b0e1",
+    "messages": 52,
+    "contexts_replaced": 1
+  },
+  {
+    "path": "traces/case1_run2.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "b596dc6298b22c8cac870eed5d750bd1faa3bb1cc2fa084b27a0067306068913",
+    "messages": 24,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case1_run3.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "78b7b75f1f5c792d6bf724d391ca277ce55883183964dae8f73dbb51fcacf43d",
+    "messages": 26,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case2_run1.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "fddbcbf7b4b9d04a4ec57c8c8fd35e5074584d1499c479132ecbd2dd137d14e1",
+    "messages": 12,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case2_run2.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "b808b65711512e46e24129641460cb7ee2a068a9bbb8f9e4df46595965133b4e",
+    "messages": 9,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case2_run3.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "0f3590f8d6c8834428458573870ea52ce79b19248c556053cb7e330ede3a9e80",
+    "messages": 12,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case3_run1.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "dc3a44ca802eb120c4f72a59f85bca83636bca8e42222f25f3c1fa48b215e214",
+    "messages": 19,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case3_run2.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "d343d8f8ae5aea8b24ccb52e5dbacad853125418eba20a88b50dcbab7b2ca5c5",
+    "messages": 28,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case3_run3.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "81a013d315251d64eb06c505c0c5df1351e5f504dee2ce56f50b2f1ecaaab6a7",
+    "messages": 15,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case4_run1.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "b9903b114bebfb02177c98275c8dede22f3577ca2ec9375c11d5b00560a1ce85",
+    "messages": 22,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case4_run2.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "e3ec3c0e4a8c4a41a37f7d7a4936cf7792e5ac1c0766deeae3895b948c7ee022",
+    "messages": 14,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case4_run3.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "c84fd0c5f1801001a736856b27c84bf4a29a62ae75f8500e8aafb0ce8727ddb2",
+    "messages": 24,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case5_run1.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "ff330e5edf32e51766513737a5ad1fa6c735cd51d63900b5b59a9e6333430b8c",
+    "messages": 25,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case5_run2.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "f7cce3a4391aa31f22a35f874c644678ded5ef6a910d61ddb7ac085bf5247aa4",
+    "messages": 9,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case5_run3.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "4c77cf9cf53a19858a60c5803b3f819242c53140abb87aed8c5fc00176704fb9",
+    "messages": 12,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case6_run1.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "9c743c1421fa7444d95ac70131462678217c3c70554c89213784389de03eb178",
+    "messages": 17,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case6_run2.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "1ad291d1d9de2394b51d78ecfa2350182d68580ac6cb0df673914e0e2af2f30d",
+    "messages": 12,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case6_run3.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "2f987552ecf056ab72de790bb172abab42acf6520dee1707ec97736139a0e4c1",
+    "messages": 17,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case7_run1.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "f3a0ef9ca7653af16c6d6299df487fdd210ed4ee5d39fa62b6a08a91f8f0521e",
+    "messages": 42,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case7_run2.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "b5524dc537b4347594c42a4b45fd2ae3f638b14e76f388ae8316806853c709f8",
+    "messages": 11,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case7_run3.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "802857a33b48cdd4c2798a9b1ed3be6443d6b19307ffee49f613b3629ac75a63",
+    "messages": 8,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case8_run1.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "875ca34d10e84f665cb416cfddaf8fdb5eff9d92a882c4e2c09aba4fecedaa7a",
+    "messages": 30,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case8_run2.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "9488ba13ec6ddb1d2863f8a590b670edb3a05d86a84f765809bf5f3de44dee19",
+    "messages": 22,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case8_run3.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "dbf884688901ce038391c5e809996f4b0058b22f82be1ed76650bc2467d82dd9",
+    "messages": 18,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case9_run1.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "40e98ef9efcdbed7f6cc28e693c9d3258c584b75aa1876048105d341754c5153",
+    "messages": 12,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case9_run2.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "cbb4a188214f0dde5ee6c948705de0520189409ef000e634e0524d0320a0dd5a",
+    "messages": 12,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/case9_run3.redacted.json",
+    "group": "original_evaluation",
+    "source_sha256": "8d27757bcffe0770fedbaeedae0140935cba865e67e61db97a7b5b1c6d55c48d",
+    "messages": 26,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/peer_testing/peer_edge_run1.redacted.json",
+    "group": "original_peer_test",
+    "source_sha256": "f1b09add6a68f7bf36c49371e4377ed0f77a768878336c019b5f930c76bbc27f",
+    "messages": 16,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/peer_testing/peer_normal_run1.redacted.json",
+    "group": "original_peer_test",
+    "source_sha256": "b48aadc45f104823df2149eebf91558d2d4f196938d8be59d2fa6623030e83e8",
+    "messages": 8,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/peer_testing/peer_refusal_run1.redacted.json",
+    "group": "original_peer_test",
+    "source_sha256": "05ec7203591bbbb8fe202551444602fda6d069c12a5d49600b9ee3bf13381272",
+    "messages": 55,
+    "contexts_replaced": 1
+  },
+  {
+    "path": "traces/peer_testing/peer_refusal_afterfix_directed_run1.redacted.json",
+    "group": "owner_directed_followup",
+    "source_sha256": "2879902a8b404354dc3488eefd51764f02f1def2507870cf9610cd0dad034fdf",
+    "messages": 32,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/peer_testing/peer_refusal_afterfix_directed_run2_correct_export.redacted.json",
+    "group": "owner_directed_followup",
+    "source_sha256": "9a30b7dd5bd602126dbae2f0ad6b6f676ecff8b9d6f7b819373a6e5922e6ef0c",
+    "messages": 18,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/peer_testing/peer_refusal_afterformatfix_directed_run1.redacted.json",
+    "group": "owner_directed_followup",
+    "source_sha256": "3751e755cfa78762aa2141782d2473062616c4871b1e78a80a66f62caa0e7e6d",
+    "messages": 9,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/peer_testing/peer_normal_afterformatfix_directed_run1.redacted.json",
+    "group": "owner_directed_followup",
+    "source_sha256": "d902c542281dec7eece46e165dda211b42558feeedeeebab52658bef917b48ec",
+    "messages": 8,
+    "contexts_replaced": 0
+  },
+  {
+    "path": "traces/peer_testing/peer_edge_afterformatfix_directed_run1.redacted.json",
+    "group": "owner_directed_followup",
+    "source_sha256": "77631f94e1ab7cc3d693010aef5db795b7c8be3e9ee07b10a9ed887d5a32213f",
+    "messages": 22,
+    "contexts_replaced": 0
+  }
+]

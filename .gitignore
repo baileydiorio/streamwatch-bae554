@@ -11,8 +11,14 @@ __pycache__/
 Thumbs.db
 
 # Keep full conversation exports private.
-/traces/*.json
+/traces/**/*.json
+!/traces/*.redacted.json
+!/traces/peer_testing/*.redacted.json
 /eval/desktop/original_traces/
 /eval/desktop/source_exports.zip
 /eval/desktop/results/original_trace_audit.json
 /eval/desktop/superseded_uploads/
+
+# Generated audits can be reproduced from the public redacted traces.
+/eval/public_trace_audit/
+
