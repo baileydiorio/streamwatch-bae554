@@ -1,0 +1,46 @@
+# Owner-supplied output of: ollama show qwen3.5:4b
+# Transcribed from the command output supplied in this conversation.
+# Personal PowerShell prompt path omitted. This is current installed-model
+# metadata, not a record of the settings sent with each historical request.
+
+Model
+    architecture        qwen35
+    parameters          4.2B
+    context length      262144
+    embedding length    2560
+    quantization        Q4_K_M
+    requires            0.30.0
+    renderer            qwen3.5
+    parser              qwen3.5
+    template source     renderer_parser
+
+Capabilities
+    completion
+    vision
+    tools
+    thinking
+        levels     false, true
+        default    true
+
+Projector
+    architecture        clip
+    parameters          333.51M
+    embedding length    1024
+    dimensions          2560
+
+Parameters
+    temperature         1
+    top_k               20
+    top_p               0.95
+    presence_penalty    1.5
+
+License
+    Apache License
+    Version 2.0, January 2004
+    ...
+
+# Interpretation:
+# - temperature=1 is an installed model default, not a measured per-request value.
+# - context length=262144 is advertised model metadata, not proof of the
+#   context actually served during evaluation.
+# - requires=0.30.0 is a requirement field, not an installed Ollama version check.

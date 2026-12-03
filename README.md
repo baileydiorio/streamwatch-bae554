@@ -6,7 +6,7 @@
 
 StreamWatch helps a monitoring technician review synthetic dissolved oxygen reports, identify questionable measurements, and recommend human follow-up.
 
-**Report status:** Peer testing, follow-ups, and a [sanitized current configuration](config/config.sanitized.yaml) are documented. Historical per-run model tags, quantization, and temperature remain unverified; the required nonzero evaluation temperature is not established. This is an honest evaluation of observed limitations, not a claim that every course requirement is complete.
+**Report status:** Peer testing, follow-ups, and a [sanitized current configuration](config/config.sanitized.yaml) are documented. Installed model metadata confirms 4.2B, Q4_K_M and default temperature 1; historical per-request settings remain unverified. This is an honest evaluation of observed limitations, not a claim that every course requirement is complete.
 
 ## 1. Task
 
@@ -24,13 +24,13 @@ StreamWatch helps a monitoring technician review synthetic dissolved oxygen repo
 |---|---|
 | Harness | Hermes Desktop on Windows; interactive exports |
 | Model | Current configuration: local `qwen3.5:4b` through Ollama |
-| Size | Current 4B; owner recalls likely 2B for Case 1, unverified |
-| Quantization | Not recorded; installed model metadata still needed |
+| Size | Installed model reports 4.2B; owner recalls likely 2B for Case 1, unverified |
+| Quantization | Installed `qwen3.5:4b`: `Q4_K_M`, from owner-supplied `ollama show` output |
 | Runs on | User's Windows computer with local Python |
 
 **Why this model:** Local inference kept synthetic reports on the computer and exposed practical memory and latency constraints. Setup explored smaller and larger models, but this is not a controlled model comparison.
 
-The supplied [configuration snapshot](config/config.sanitized.yaml) confirms the current model tag and local endpoint. It requests `ollama_num_ctx=65536`, while provider metadata says 32768. Effective served context is unverified. Temperature is absent; response variation does not establish a nonzero value. The file's `_config_version` is not an application version or historical run record. Per-run tags and quantization remain unverified, so findings concern the observed workflow.
+The supplied [configuration snapshot](config/config.sanitized.yaml) confirms the current model tag and local endpoint. It requests `ollama_num_ctx=65536`, while provider metadata says 32768. Installed [model metadata](config/ollama-model-info.txt) advertises 262144 context capacity and temperature 1, top_k 20, top_p 0.95, and presence_penalty 1.5. These defaults support a nonzero-temperature configuration; per-request overrides and historical served context were not logged. Temperature is absent from the supplied config, and `_config_version` is not an application version. Findings concern the observed workflow, not a controlled model comparison.
 
 ## 3. Skill
 
@@ -161,7 +161,7 @@ python eval/desktop/eval/audit_public_traces.py
 
 For an interactive demonstration, open Hermes and request review of an absolute path to a report. Explicitly name `stream-watch` for a directed-use test; omit its name for a separate discovery test. Export the complete chat as JSON, including failures and tool results. Keep corrective follow-ups separate from initial responses. The public-trace runner writes scores and audit results under `eval/public_trace_audit/`; its inputs are renamed redacted copies, not unaltered originals.
 
-Before submission, obtain installed quantization metadata and resolve or explicitly disclose the missing nonzero-temperature evidence. Confirm that the instructor can review the redacted traces and the disclosed peer-case provenance. Prepare the two-minute demo, then create and push the required `final` tag on the commit intended for grading.
+Current quantization and nonzero model-default temperature are documented; keep the historical per-request uncertainty explicit before submission. Confirm that the instructor can review the redacted traces and the disclosed peer-case provenance. Prepare the two-minute demo, then create and push the required `final` tag on the commit intended for grading.
 
 ## Repository contents
 
