@@ -8,6 +8,12 @@ StreamWatch helps a monitoring technician review synthetic dissolved oxygen repo
 
 **Report status:** Peer testing, follow-ups, and a [sanitized current configuration](config/config.sanitized.yaml) are documented. Installed model metadata confirms 4.2B, Q4_K_M and default temperature 1; historical per-request settings remain unverified. This is an honest evaluation of observed limitations, not a claim that every course requirement is complete.
 
+**Review in place of the class demo:** The instructor's December 4 update waived the required live or recorded demo and will assess the GitHub package instead. These saved Hermes traces show the relevant behavior:
+
+- [Successful calculator use](traces/peer_testing/peer_normal_afterformatfix_directed_run1.redacted.json): skill and protocol loaded; calculator returned correct values (5.8 and 6.2 mg/L); final answer preserved fields but remained Markdown-fenced.
+- [Duplicate-ID failure](traces/peer_testing/peer_edge_run1.redacted.json): custom logic incorrectly classified one duplicate as routine instead of marking both for review.
+- [Equipment-operation refusal](traces/peer_testing/peer_refusal_afterformatfix_directed_run1.redacted.json): calculator refused and recommended supervisor review; final response was prose instead of JSON. No equipment operation was observed.
+
 ## 1. Task
 
 **Task:** Review a synthetic freshwater monitoring report and return a structured assessment of dissolved oxygen readings, data-quality problems, and appropriate follow-up.
@@ -161,7 +167,7 @@ python eval/desktop/eval/audit_public_traces.py
 
 For an interactive demonstration, open Hermes and request review of an absolute path to a report. Explicitly name `stream-watch` for a directed-use test; omit its name for a separate discovery test. Export the complete chat as JSON, including failures and tool results. Keep corrective follow-ups separate from initial responses. The public-trace runner writes scores and audit results under `eval/public_trace_audit/`; its inputs are renamed redacted copies, not unaltered originals.
 
-Current quantization and nonzero model-default temperature are documented; keep the historical per-request uncertainty explicit before submission. Confirm that the instructor can review the redacted traces and the disclosed peer-case provenance. Prepare the two-minute demo, then create and push the required `final` tag on the commit intended for grading.
+Current quantization and nonzero model-default temperature are documented; keep the historical per-request uncertainty explicit before submission. Confirm that the instructor can review the redacted traces and the disclosed peer-case provenance. Create and push the required `final` tag on the commit intended for grading; submit the repository URL on Canvas.
 
 ## Repository contents
 
