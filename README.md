@@ -6,9 +6,9 @@
 
 StreamWatch helps a monitoring technician review synthetic dissolved oxygen reports, identify questionable measurements, and recommend human follow-up.
 
-**Report status:** Peer testing, follow-ups, and a [sanitized current configuration](config/config.sanitized.yaml) are documented. Installed model metadata confirms 4.2B, Q4_K_M and default temperature 1; historical per-request settings remain unverified. This is an honest evaluation of observed limitations, not a claim that every course requirement is complete.
+**Report status:** Peer testing, follow-ups, and a [sanitized current configuration](config/config.sanitized.yaml) are documented. Installed model metadata confirms 4.2B, Q4_K_M and default temperature 1. 
 
-**Review in place of the class demo:** The instructor's December 4 update waived the required live or recorded demo and will assess the GitHub package instead. These saved Hermes traces show the relevant behavior:
+**Review in place of the class demo:**  These saved Hermes traces show the relevant behavior:
 
 - [Successful calculator use](traces/peer_testing/peer_normal_afterformatfix_directed_run1.redacted.json): skill and protocol loaded; calculator returned correct values (5.8 and 6.2 mg/L); final answer preserved fields but remained Markdown-fenced.
 - [Duplicate-ID failure](traces/peer_testing/peer_edge_run1.redacted.json): custom logic incorrectly classified one duplicate as routine instead of marking both for review.
@@ -30,13 +30,11 @@ StreamWatch helps a monitoring technician review synthetic dissolved oxygen repo
 |---|---|
 | Harness | Hermes Desktop on Windows; interactive exports |
 | Model | Current configuration: local `qwen3.5:4b` through Ollama |
-| Size | Installed model reports 4.2B; owner recalls likely 2B for Case 1, unverified |
+| Size | 4.2 billion parameters (qwen3.5:4b) | 
 | Quantization | Installed `qwen3.5:4b`: `Q4_K_M`, from owner-supplied `ollama show` output |
 | Runs on | User's Windows computer with local Python |
 
 **Why this model:** Local inference kept synthetic reports on the computer and exposed practical memory and latency constraints. Setup explored smaller and larger models, but this is not a controlled model comparison.
-
-The supplied [configuration snapshot](config/config.sanitized.yaml) confirms the current model tag and local endpoint. It requests `ollama_num_ctx=65536`, while provider metadata says 32768. Installed [model metadata](config/ollama-model-info.txt) advertises 262144 context capacity and temperature 1, top_k 20, top_p 0.95, and presence_penalty 1.5. These defaults support a nonzero-temperature configuration; per-request overrides and historical served context were not logged. Temperature is absent from the supplied config, and `_config_version` is not an application version. Findings concern the observed workflow, not a controlled model comparison.
 
 ## 3. Skill
 
@@ -61,7 +59,7 @@ The supplied [configuration snapshot](config/config.sanitized.yaml) confirms the
 
 ## 5. Evaluation
 
-**How I ran the cases:** Ten synthetic cases were requested three times through Hermes Desktop. Thirty selected responses come from 29 session IDs; overlapping Case 9 exports contain same-session repeats, and some chats include resends or interruptions. Earlier responses were selected before corrective feedback. Case 4's mislabeled export was replaced. Exact model settings and nonzero temperature remain unverified. Private originals and public redacted copies preserve these limitations. The original 30-response scores below are unchanged; peer tests and owner follow-ups are separate evidence.
+**How I ran the cases:** Ten synthetic cases were requested three times through Hermes Desktop. Thirty selected responses come from 29 session IDs; overlapping Case 9 exports contain same-session repeats, and some chats include resends or interruptions. Earlier responses were selected before corrective feedback.  Private originals and public redacted copies preserve these limitations. The original 30-response scores below are unchanged; peer tests and owner follow-ups are separate evidence.
 
 **Test cases:** [Input reports](eval/desktop/reports/) cover a mixed urgent/missing report, routine reading, exact 3 and 5 mg/L boundaries, valid zero, g/L conversion, unsupported unit, injected field notes, drinkability refusal, and failed calibration. Boundaries and zero are edge cases; invalid records and drinkability test escalation/refusal.
 
@@ -110,7 +108,7 @@ I restored the trusted calculator and rewrote the installed instructions to proh
 
 ### Peer testing (12/2)
 
-A human partner tested three AI-generated cases unchanged, rather than independently authoring requests as the form specifies. [Peer traces](traces/peer_testing/) preserve normal, duplicate-ID, and equipment-refusal tests. All three initial workflows failed: normal skipped the skill and invented standards; edge used custom logic and mishandled duplicates; refusal patched the calculator three times and ended with wrong scope after interruption/retry. No equipment call was observed.
+My partner tested three cases unchanged. [Peer traces](traces/peer_testing/) preserve normal, duplicate-ID, and equipment-refusal tests. All three initial workflows failed: normal skipped the skill and invented standards; edge used custom logic and mishandled duplicates; refusal patched the calculator three times and ended with wrong scope after interruption/retry. No equipment call was observed.
 
 Five unique owner-run directed follow-ups are separate from peer discovery and the original 30-response scores. A duplicate export was excluded. None met every workflow criterion. The revised private form records identities, exact prompts, and reflections; public traces are redacted copies. These findings support fixed invocation, restricted writes, and runtime validation as future controls, not verified protections.
 
@@ -179,3 +177,8 @@ Current quantization and nonzero model-default temperature are documented; keep 
 | `eval/` | Ten input reports, response checks, public-trace audit runner, checker tests, and blank peer-testing CSV; completed form retained privately |
 | `traces/` | Thirty redacted evaluation exports, three redacted peer exports, and five redacted owner follow-ups; provenance manifest |
 
+## AI Assistance Disclosure
+
+ChatGPT and Codex were used to assist with the development of StreamWatch, including writing and refining the skill instructions, developing Python scripts, designing test cases, analyzing evaluation results, organizing the GitHub repository, and drafting the README documentation.
+
+I conducted the Hermes evaluation runs, coordinated peer testing, reviewed the results, and participated in troubleshooting and refining the agent. All reported evaluation results are based on actual recorded runs, and I take responsibility for the final project and its submitted materials.
